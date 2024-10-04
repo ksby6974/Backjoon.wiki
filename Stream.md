@@ -15,7 +15,12 @@ StreamReader name = new StreamReader(string s);
 
 ### 예시
 StreamReader sr = new StreamReader(Console.OpenStandardInput());
+
+_※ OpenStandardInput()은 표준 입력 스트림을 반환_
+
 StreamWriter sw = new StreamWriter(Console.OpenStandardOutput());
+
+_※ OpenStandardOutput()은 표준 출력 스트림을 반환_
 
 ## 리소스 해제
 
